@@ -31,19 +31,5 @@
         AppleMenuBarVisibleInFullscreen = true;
       };
     };
-
-    # TODO(nix-darwin): macOS 26 的控制中心模式值 8 无法由当前两态 option
-    # 无损表达。以下上游 option 已存在，但目前只能接受 bool：
-    # - system.defaults.controlcenter.AirDrop
-    # - system.defaults.controlcenter.Bluetooth
-    # - system.defaults.controlcenter.NowPlaying
-    #
-    # 以下控件目前还没有专用的 nix-darwin option：
-    # - KeyboardBrightness
-    # - TimeMachine
-    # - VoiceControl
-    # - Weather
-    #
-    # 等待上游支持 macOS 26 的多态显示模式后再声明这些配置。
   };
 }

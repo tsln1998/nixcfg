@@ -1,7 +1,6 @@
-# TODO: 实在是没有找到 konsole 把 Toolbar 设置放到哪个文件，只能暂时先用 flags 覆盖
+# Konsole stores toolbar visibility in ~/.local/state/konsolestaterc.
 #
-# 目前疑似的文件有:
-#   ~/.local/state/konsolestaterc
+# Nix cannot manage this file format directly, so we hide the toolbars with a command-line flag.
 #
 _: final: prev: {
   kdePackages = prev.kdePackages.overrideScope (

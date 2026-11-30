@@ -12,8 +12,7 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/release-26.11";
-    # TODO: wait for nixos-26.11
-    nixpkgs-nixos.url = "github:NixOS/nixpkgs/nixos-26.11-small";
+    nixpkgs-nixos.url = "github:NixOS/nixpkgs/nixos-26.11";
     # TODO: wait for nixpkgs-26.11-darwin
     nixpkgs-darwin.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
