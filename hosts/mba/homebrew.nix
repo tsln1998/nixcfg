@@ -10,12 +10,11 @@ _: {
     { name = "chatgpt"; }
     { name = "ghostty"; }
     { name = "cyberduck"; }
-    { name = "tableplus"; }
     { name = "pearcleaner"; }
+    { name = "google-drive"; }
     { name = "google-chrome"; }
     { name = "tailscale-app"; }
     { name = "keepingyouawake"; }
-    { name = "microsoft-office"; }
     { name = "visual-studio-code"; }
     { name = "homebrew/flcash/flclash"; }
     { name = "homebrew/govault/govault"; }

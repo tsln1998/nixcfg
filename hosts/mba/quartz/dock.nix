@@ -21,22 +21,25 @@ _: {
         app = "/Applications/Feishu.app";
       }
       {
-        app = "/Applications/GoVault.app";
+        app = "/Applications/FlClash.app";
       }
       {
         app = "/Applications/Ghostty.app";
       }
       {
-        app = "/Applications/FlClash.app";
+        app = "/Applications/Visual Studio Code.app";
       }
       {
-        app = "/Applications/Notion.app";
+        app = "/Applications/GoVault.app";
+      }
+      {
+        app = "/System/Applications/Podcasts.app";
       }
       {
         app = "/Applications/ChatGPT.app";
       }
       {
-        app = "/System/Applications/Podcasts.app";
+        app = "/Applications/Notion.app";
       }
       {
         app = "/Applications/Eudic.app";
@@ -45,22 +48,10 @@ _: {
         app = "/Applications/Nix Apps/Aictionary.app";
       }
       {
-        app = "/Applications/Visual Studio Code.app";
-      }
-      {
-        app = "/Applications/Microsoft Outlook.app";
-      }
-      {
-        app = "/Applications/Microsoft Word.app";
-      }
-      {
-        app = "/Applications/Microsoft Excel.app";
+        app = "/Applications/Google Drive.app";
       }
       {
         app = "/Applications/Cyberduck.app";
-      }
-      {
-        app = "/Applications/TablePlus.app";
       }
     ];
   };
