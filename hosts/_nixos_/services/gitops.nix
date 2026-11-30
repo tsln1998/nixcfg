@@ -10,6 +10,13 @@
     # Never update flake inputs or channels on the host.
     upgrade = false;
 
+    flags = [
+      "--update-input"
+      "nixpkgs"
+      "--update-input"
+      "nixpkgs-nixos"
+    ];
+
     # Hourly trigger, randomized by 15min so hosts don't act at the same moment.
     dates = "hourly";
     randomizedDelaySec = "15min";
