@@ -6,12 +6,12 @@
   },
   "magpie": {
     "repo": "ghcr.io/yetone/magpie",
-    "tag": "0.1.4777",
+    "tag": "0.1.5192",
     "tag_prefix": ""
   },
   "substore": {
     "repo": "docker.io/xream/sub-store",
-    "tag": "2.44.30",
+    "tag": "2.44.35",
     "tag_prefix": ""
   }
 }
