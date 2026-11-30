@@ -27,19 +27,19 @@ in
       defaultProjectTrust = "always";
 
       enabledModels = [
-        "openai/gpt-6-luna"
-        "openai/gpt-6-astra"
-        "openai/gpt-6.1-sol"
-        "openai/gpt-6.1-terra"
         "deepseek/deepseek-flash"
+        "openai/gpt-6.2-sol"
+        "openai/gpt-6.2-astra"
+        "openai/gpt-6.1-terra"
+        "openai/gpt-6-luna"
       ];
 
       modelThinkingLevels = {
-        "openai/gpt-6-luna" = "max";
-        "openai/gpt-6-astra" = "medium";
-        "openai/gpt-6.1-sol" = "xhigh";
-        "openai/gpt-6.1-terra" = "xhigh";
         "deepseek/deepseek-flash" = "high";
+        "openai/gpt-6.2-sol" = "xhigh";
+        "openai/gpt-6.2-astra" = "medium";
+        "openai/gpt-6.1-terra" = "xhigh";
+        "openai/gpt-6-luna" = "max";
       };
 
       compaction = {
@@ -60,27 +60,27 @@ in
             thinking = "max";
           };
           researcher = {
-            model = "openai/gpt-6.1-sol";
+            model = "openai/gpt-6.2-sol";
             thinking = "medium";
           };
           reviewer = {
-            model = "openai/gpt-6.1-sol";
+            model = "openai/gpt-6.2-sol";
             thinking = "xhigh";
           };
           worker = {
-            model = "openai/gpt-6.1-sol";
+            model = "openai/gpt-6.2-sol";
             thinking = "xhigh";
           };
           oracle = {
-            model = "openai/gpt-6-astra";
+            model = "openai/gpt-6.2-astra";
             thinking = "medium";
           };
           delegate = {
-            model = "openai/gpt-6.1-sol";
+            model = "openai/gpt-6.2-sol";
             thinking = "xhigh";
           };
           evidence-auditor = {
-            model = "openai/gpt-6.1-sol";
+            model = "openai/gpt-6.2-sol";
             thinking = "xhigh";
           };
         };
