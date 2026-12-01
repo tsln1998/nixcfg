@@ -11,10 +11,7 @@
   };
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/release-26.11";
-    nixpkgs-nixos.url = "github:NixOS/nixpkgs/nixos-26.11";
-    # TODO: wait for nixpkgs-26.11-darwin
-    nixpkgs-darwin.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
 
     treefmt-nix.url = "github:numtide/treefmt-nix";
@@ -37,8 +34,7 @@
     flake-utils.url = "github:numtide/flake-utils";
     flake-utils.inputs.systems.follows = "systems";
 
-    # TODO: wait for release-26.11
-    home-manager.url = "github:nix-community/home-manager";
+    home-manager.url = "github:nix-community/home-manager/release-26.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
     keyring.url = "github:tsln1998/keyring-rs";
@@ -47,8 +43,7 @@
     keyring.inputs.flake-utils.follows = "flake-utils";
     keyring.inputs.treefmt-nix.follows = "treefmt-nix";
 
-    # TODO: wait for nix-darwin-26.11
-    nix-darwin.url = "github:nix-darwin/nix-darwin";
+    nix-darwin.url = "github:nix-darwin/nix-darwin/nix-darwin-26.11";
     nix-darwin.inputs.nixpkgs.follows = "nixpkgs";
 
     nix-homebrew.url = "github:zhaofengli/nix-homebrew";
@@ -88,8 +83,6 @@
     {
       self,
       nixpkgs,
-      nixpkgs-nixos,
-      nixpkgs-darwin,
       nix-darwin,
       treefmt-nix,
       home-manager,
@@ -98,7 +91,6 @@
     }@inputs:
     let
       inherit (nixpkgs) lib;
-      inherit (nixpkgs.lib.systems) inspect parse;
       inherit (nixpkgs.lib.strings) toLower;
       # load tools
       tools = import ./tools (with self; { inherit inputs outputs lib; });
@@ -107,16 +99,9 @@
       # load nixpkgs
       pkgsFor = nixpkgs.lib.genAttrs flake-utils.lib.defaultSystems (
         system:
-        import
-          (
-            if inspect.predicates.isDarwin (parse.mkSystemFromString system) then
-              nixpkgs-darwin
-            else
-              nixpkgs-nixos
-          )
-          {
-            inherit system overlays;
-          }
+        import nixpkgs {
+          inherit system overlays;
+        }
       );
       # load formatter
       treefmtFor = nixpkgs.lib.genAttrs (builtins.attrNames pkgsFor) (
@@ -127,7 +112,7 @@
         { hostName, system, ... }@args:
         {
           name = hostName;
-          value = nixpkgs-nixos.lib.nixosSystem (
+          value = nixpkgs.lib.nixosSystem (
             {
               inherit system;
               modules = [

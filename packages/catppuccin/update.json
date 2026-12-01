@@ -1,8 +1,8 @@
 {
   "konsole": {
-    "hash": "sha256-d5+ygDrNl2qBxZ5Cn4U7d836+ZHz77m6/yxTIANd9BU=",
-    "rev": "3b64040e3f4ae5afb2347e7be8a38bc3cd8c73a8",
-    "url": "https://github.com/catppuccin/konsole/archive/3b64040e3f4ae5afb2347e7be8a38bc3cd8c73a8.tar.gz",
-    "version": "3b6404"
+    "hash": "sha256-TR6eivKpBBzRJCZgFu6YdHtvfGMxl7m7+Ff5T7rcSPg=",
+    "rev": "a4e18c1c8bba6c283ed3b539100050c3d9a80bee",
+    "url": "https://github.com/catppuccin/konsole/archive/a4e18c1c8bba6c283ed3b539100050c3d9a80bee.tar.gz",
+    "version": "a4e18c"
   }
 }
