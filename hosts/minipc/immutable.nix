@@ -1,7 +1,4 @@
-_:
-let
-in
-{
+_: {
   # Root filesystem is an impermanent subvolume: every boot starts from a
   # fresh @root, and whatever should outlive a reboot must be listed below.
 

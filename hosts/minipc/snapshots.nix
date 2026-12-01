@@ -19,9 +19,10 @@ in
 {
   # Mount the top-level Btrfs volume for subvolume maintenance and snapshots.
   fileSystems.${mountpoint} = {
-    device = device;
+    inherit device;
+    inherit options;
+
     fsType = "btrfs";
-    options = options;
   };
 
   # Impermanence: root is a fresh subvolume on every boot
@@ -95,13 +96,13 @@ in
             ${mountpoint} = {
               snapshot_dir = snap;
               subvolume = {
-                "@nix" = { 
+                "@nix" = {
                   snapshot_create = "onchange";
                 };
-                "@boot" = { 
+                "@boot" = {
                   snapshot_create = "onchange";
                 };
-                "@persist" = { 
+                "@persist" = {
                   snapshot_create = "always";
                 };
               };

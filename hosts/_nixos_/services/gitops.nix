@@ -1,4 +1,4 @@
-{ lib, config, ... }: {
+_: {
   # Hourly GitOps deploy
   system.autoUpgrade = {
     enable = true;
@@ -10,13 +10,6 @@
     # Never update flake inputs or channels on the host.
     upgrade = false;
 
-    flags = [
-      "--update-input"
-      "nixpkgs"
-      "--update-input"
-      "nixpkgs-nixos"
-    ];
-
     # Hourly trigger, randomized by 15min so hosts don't act at the same moment.
     dates = "hourly";
     randomizedDelaySec = "15min";
@@ -27,15 +20,6 @@
     rebootWindow = {
       lower = "02:59";
       upper = "04:59";
-    };
-  };
-
-  # Block live switches across NixOS releases or systemd major versions.
-  system.switch = {
-    enable = true;
-    inhibitors = {
-      release = config.system.nixos.release;
-      systemd = lib.versions.major config.systemd.package.version;
     };
   };
 
