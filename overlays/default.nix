@@ -5,6 +5,5 @@ _: [
   (import ./repos/firefox.nix _)
   (import ./repos/local.nix _)
   (import ./tweaks/shortcut.nix _)
-  (import ./tweaks/wayland.nix _)
   (import ./tweaks/konsole.nix _)
 ]
