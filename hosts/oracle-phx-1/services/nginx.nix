@@ -17,6 +17,10 @@ in
     '';
   };
 
+  systemd.tmpfiles.rules = [
+    "d /var/log/nginx 0755 nginx nginx -"
+  ];
+
   systemd.services.nginx = {
     restartTriggers = [
       secrets."hosts/${hostName}/nginx/config.conf".file
