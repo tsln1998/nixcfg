@@ -28,7 +28,7 @@ in
 
       enabledModels = [
         "deepseek/deepseek-flash"
-        "openai/gpt-6.2-sol"
+        "openai/gpt-6.1-sol"
         "openai/gpt-6.2-astra"
         "openai/gpt-6.1-terra"
         "openai/gpt-6-luna"
@@ -36,7 +36,7 @@ in
 
       modelThinkingLevels = {
         "deepseek/deepseek-flash" = "high";
-        "openai/gpt-6.2-sol" = "xhigh";
+        "openai/gpt-6.1-sol" = "xhigh";
         "openai/gpt-6.2-astra" = "medium";
         "openai/gpt-6.1-terra" = "xhigh";
         "openai/gpt-6-luna" = "max";
@@ -60,15 +60,15 @@ in
             thinking = "max";
           };
           researcher = {
-            model = "openai/gpt-6.2-sol";
+            model = "openai/gpt-6.1-sol";
             thinking = "medium";
           };
           reviewer = {
-            model = "openai/gpt-6.2-sol";
+            model = "openai/gpt-6.1-sol";
             thinking = "xhigh";
           };
           worker = {
-            model = "openai/gpt-6.2-sol";
+            model = "openai/gpt-6.1-sol";
             thinking = "xhigh";
           };
           oracle = {
@@ -76,11 +76,11 @@ in
             thinking = "medium";
           };
           delegate = {
-            model = "openai/gpt-6.2-sol";
+            model = "openai/gpt-6.1-sol";
             thinking = "xhigh";
           };
           evidence-auditor = {
-            model = "openai/gpt-6.2-sol";
+            model = "openai/gpt-6.1-sol";
             thinking = "xhigh";
           };
         };
