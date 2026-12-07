@@ -25,8 +25,8 @@ __pycache__
 
 # Ignore editor files
 .vscode/*
+.zed/*
 
 # Ignore markdowns
 /**/*.md
 !/README*.md
-
