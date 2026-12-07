@@ -143,6 +143,9 @@
       ".vscode-shared"
       ".config/Code"
 
+      # Zed
+      ".local/share/zed"
+
       # Zoxide
       ".local/share/zoxide"
 

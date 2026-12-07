@@ -27,6 +27,11 @@ in
     # Extensions
     extensions = [
       "material-icon-theme"
+      # Common
+      "dockerfile"
+      "toml"
+      "log"
+      "sql"
     ];
 
     # Install the remote server on Linux
@@ -133,6 +138,7 @@ in
 
     # User keymaps
     userKeymaps = [
+      # Toggle workspace zoom (full screen)
       {
         context = "Workspace";
         bindings = {
@@ -143,6 +149,24 @@ in
         context = "Editor";
         unbind = {
           f12 = "editor::GoToDefinition";
+        };
+      }
+      # Toggle diff viewer (like vscode)
+      {
+        context = "Editor && multibuffer";
+        bindings = {
+          f4 = "editor::OpenExcerpts";
+        };
+      }
+      {
+        context = "Editor && !multibuffer";
+        bindings = {
+          f4 = "git::OpenFileDiff";
+        };
+      }
+      {
+        unbind = {
+          f4 = "debugger::Start";
         };
       }
     ];
