@@ -1,18 +1,22 @@
 {
-  _vsc_pkg_,
-  _vsc_profile_,
   pkgs,
+  config,
+  # Shared profile helper
+  _vsc_profile,
   ...
 }:
 let
-  market = pkgs.vscode-extensions;
+  inherit (config.programs.vscode.profiles) default;
 in
 {
-  programs.${_vsc_pkg_}.profiles.Cxx = _vsc_profile_ {
-    extensions = [
-      market.ms-vscode.cpptools
-      market.ms-vscode.cmake-tools
-      market.vadimcn.vscode-lldb
-    ];
-  };
+  programs.vscode.profiles.Cxx = _vsc_profile (
+    with pkgs.vscode-extensions;
+    {
+      extensions = (default.extensions or [ ]) ++ [
+        ms-vscode.cpptools
+        ms-vscode.cmake-tools
+        vadimcn.vscode-lldb
+      ];
+    }
+  );
 }

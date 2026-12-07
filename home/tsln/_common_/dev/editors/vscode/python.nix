@@ -1,20 +1,24 @@
 {
-  _vsc_pkg_,
-  _vsc_profile_,
   pkgs,
+  config,
+  # Shared profile helper
+  _vsc_profile,
   ...
 }:
 let
-  market = pkgs.vscode-extensions;
+  inherit (config.programs.vscode.profiles) default;
 in
 {
-  programs.${_vsc_pkg_}.profiles.Python = _vsc_profile_ {
-    extensions = [
-      market.ms-python.python
-      market.ms-python.debugpy
-      market.ms-python.isort
-      market.ms-python.vscode-pylance
-      market.ms-python.autopep8
-    ];
-  };
+  programs.vscode.profiles.Python = _vsc_profile (
+    with pkgs.vscode-extensions;
+    {
+      extensions = (default.extensions or [ ]) ++ [
+        ms-python.python
+        ms-python.debugpy
+        ms-python.isort
+        ms-python.vscode-pylance
+        ms-python.autopep8
+      ];
+    }
+  );
 }

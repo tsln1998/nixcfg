@@ -1,17 +1,21 @@
 {
-  _vsc_pkg_,
-  _vsc_profile_,
   pkgs,
+  config,
+  # Shared profile helper
+  _vsc_profile,
   ...
 }:
 let
-  market = pkgs.vscode-extensions;
+  inherit (config.programs.vscode.profiles) default;
 in
 {
-  programs.${_vsc_pkg_}.profiles.Flutter = _vsc_profile_ {
-    extensions = [
-      market.dart-code.dart-code
-      market.dart-code.flutter
-    ];
-  };
+  programs.vscode.profiles.Flutter = _vsc_profile (
+    with pkgs.vscode-extensions;
+    {
+      extensions = (default.extensions or [ ]) ++ [
+        dart-code.dart-code
+        dart-code.flutter
+      ];
+    }
+  );
 }
