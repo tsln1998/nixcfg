@@ -7,6 +7,9 @@
             Number = 4;
             Rows = 2;
           };
+          ElectricBorders = {
+            TopLeft = "";
+          };
           TabBox = {
             LayoutName = "sidebar";
           };
