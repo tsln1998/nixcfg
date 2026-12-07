@@ -11,7 +11,9 @@ let
 
   fonts = {
     primary = lib.head defaultFonts.monospace;
-    fallbacks = defaultFonts.sansSerif ++ defaultFonts.emoji;
+    fallbacks = map (lib.strings.replaceString "CJK" "Mono CJK") (
+      defaultFonts.sansSerif ++ defaultFonts.emoji
+    );
   };
 in
 {
@@ -96,8 +98,9 @@ in
       # Panels
       git_panel = {
         dock = "left";
-        entry_primary_click_action = "file_diff";
+        group_by = "staging";
         folder_indicator = "both";
+        entry_primary_click_action = "file_diff";
         file_icons = true;
         tree_view = true;
         show_count_badge = true;
@@ -115,6 +118,11 @@ in
 
       collaboration_panel = {
         button = false;
+      };
+
+      # Markdown
+      markdown_preview = {
+        limit_content_width = false;
       };
 
       # Trust all Git worktrees
@@ -142,31 +150,50 @@ in
       {
         context = "Workspace";
         bindings = {
-          f12 = "workspace::ToggleZoom";
+          "f12" = "workspace::ToggleZoom";
         };
       }
       {
         context = "Editor";
         unbind = {
-          f12 = "editor::GoToDefinition";
+          "f12" = "editor::GoToDefinition";
         };
       }
       # Toggle diff viewer (like vscode)
       {
         context = "Editor && multibuffer";
         bindings = {
-          f4 = "editor::OpenExcerpts";
+          "f4" = "editor::OpenExcerpts";
         };
       }
       {
         context = "Editor && !multibuffer";
         bindings = {
-          f4 = "git::OpenFileDiff";
+          "f4" = "git::OpenFileDiff";
         };
       }
       {
         unbind = {
-          f4 = "debugger::Start";
+          "f4" = "debugger::Start";
+        };
+      }
+      # Toggle Repository
+      {
+        bindings = {
+          "ctrl-escape" = "git::SelectRepo";
+        };
+      }
+      # Unbind conflicted
+      {
+        context = "Workspace";
+        unbind = {
+          "ctrl-j" = "workspace::ToggleBottomDock";
+        };
+      }
+      {
+        context = "Workspace";
+        unbind = {
+          "shift shift" = "command_palette::Toggle";
         };
       }
     ];

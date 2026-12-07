@@ -7,16 +7,16 @@
     subpixelRendering = "rgb";
     defaultFonts = {
       serif = [
-        "Noto Serif Mono CJK SC"
-        "Noto Serif Mono CJK TC"
-        "Noto Serif Mono CJK JP"
-        "Noto Serif Mono CJK KR"
+        "Noto Serif CJK SC"
+        "Noto Serif CJK TC"
+        "Noto Serif CJK JP"
+        "Noto Serif CJK KR"
       ];
       sansSerif = [
-        "Noto Sans Mono CJK SC"
-        "Noto Sans Mono CJK TC"
-        "Noto Sans Mono CJK JP"
-        "Noto Sans Mono CJK KR"
+        "Noto Sans CJK SC"
+        "Noto Sans CJK TC"
+        "Noto Sans CJK JP"
+        "Noto Sans CJK KR"
       ];
       monospace = [
         "Monaspace Neon"
