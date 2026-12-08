@@ -1,0 +1,21 @@
+{
+  "platforms": {
+    "aarch64-darwin": {
+      "hash": "sha256-D82bKpNzrmSVzJbztnfaPVAvcUMHUEj1NVpDbahYqfQ=",
+      "url": "https://github.com/txchen/govault/releases/download/v0.9.6/govault-0.9.6-macos-arm64.dmg"
+    },
+    "aarch64-linux": {
+      "hash": "sha256-NtCrEsCBayEdOVjjrW7m2XPNOR34rshGQyPVv67Mp84=",
+      "url": "https://github.com/txchen/govault/releases/download/v0.9.6/govault-0.9.6-linux-arm64.pkg.tar.gz"
+    },
+    "x86_64-darwin": {
+      "hash": "sha256-UKKQPoRQUfJXB2NBfP4geRRmEFIeKWS2IF/xyg0cpx0=",
+      "url": "https://github.com/txchen/govault/releases/download/v0.9.6/govault-0.9.6-macos-x64.dmg"
+    },
+    "x86_64-linux": {
+      "hash": "sha256-U7o1qR5g+Bz/DuXaGSENJ5TCKNvVX7sLpoZGYff0YvE=",
+      "url": "https://github.com/txchen/govault/releases/download/v0.9.6/govault-0.9.6-linux-x64.pkg.tar.gz"
+    }
+  },
+  "version": "0.9.6"
+}

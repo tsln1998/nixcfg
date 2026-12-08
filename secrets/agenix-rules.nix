@@ -36,5 +36,4 @@ in
   "users/tsln/kube/config.age".publicKeys = users.tsln;
   "users/tsln/codex/config.toml.age".publicKeys = users.tsln;
   "users/tsln/pi/agent/models.json.age".publicKeys = users.tsln;
-  "users/tsln/keyring/config.toml.age".publicKeys = users.tsln;
 }

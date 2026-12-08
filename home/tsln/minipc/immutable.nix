@@ -83,15 +83,17 @@
       ".cache/golangci-lint"
       ".cache/gopls"
 
+      # GoVault
+      ".config/GoVault CLI"
+      ".local/share/dev.txchen.govault"
+      ".local/state/dev.txchen.govault"
+
       # Gradle
       ".gradle"
 
       # Herdr
       ".config/herdr"
       ".local/state/herdr"
-
-      # Keyring
-      ".local/state/keyring"
 
       # Nali
       ".local/share/nali"

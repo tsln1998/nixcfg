@@ -247,35 +247,6 @@
         "type": "github"
       }
     },
-    "keyring": {
-      "inputs": {
-        "flake-utils": [
-          "flake-utils"
-        ],
-        "nixpkgs": [
-          "nixpkgs"
-        ],
-        "systems": [
-          "systems"
-        ],
-        "treefmt-nix": [
-          "treefmt-nix"
-        ]
-      },
-      "locked": {
-        "lastModified": 1794988318,
-        "narHash": "sha256-wacs43zRwmVLFF4yxbdD8OE9K1I3mltRQrnkWYwrVBc=",
-        "owner": "tsln1998",
-        "repo": "keyring-rs",
-        "rev": "95ed3894fc3d2482af5a21a7400ffb9ea90358d2",
-        "type": "github"
-      },
-      "original": {
-        "owner": "tsln1998",
-        "repo": "keyring-rs",
-        "type": "github"
-      }
-    },
     "nix-darwin": {
       "inputs": {
         "nixpkgs": [
@@ -387,7 +358,6 @@
         "homebrew-flcash": "homebrew-flcash",
         "homebrew-govault": "homebrew-govault",
         "impermanence": "impermanence",
-        "keyring": "keyring",
         "nix-darwin": "nix-darwin",
         "nix-homebrew": "nix-homebrew",
         "nixpkgs": "nixpkgs",
