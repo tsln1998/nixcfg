@@ -47,8 +47,13 @@ in
       # Use JetBrains keybindings
       base_keymap = "JetBrains";
 
-      # Icon theme
+      # theme
       icon_theme = "Material Icon Theme";
+
+      theme = {
+        light = "One Light";
+        dark = "One Dark";
+      };
 
       # Reveal open files in their existing pane
       reveal_if_open = true;
@@ -79,6 +84,10 @@ in
 
       buffer_font_family = fonts.primary;
       buffer_font_fallbacks = fonts.fallbacks;
+      buffer_font_size = 14.0;
+      buffer_line_height = {
+        custom = 1.4;
+      };
 
       # Minimap
       minimap = {

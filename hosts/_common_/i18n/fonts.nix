@@ -1,6 +1,6 @@
 { pkgs, ... }:
 {
   fonts.packages = with pkgs; [
-    nerd-fonts.monaspace
+    nerd-fonts.caskaydia-cove
   ];
 }

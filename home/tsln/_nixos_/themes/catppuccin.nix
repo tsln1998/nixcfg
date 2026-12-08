@@ -21,8 +21,5 @@
     # Alacritty
     alacritty.enable = lib.mkDefault true;
     alacritty.flavor = lib.mkDefault "mocha";
-
-    # Zed
-    zed.enable = lib.mkDefault true;
   };
 }

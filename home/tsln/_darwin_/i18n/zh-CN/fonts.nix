@@ -12,7 +12,7 @@ _: {
         "PingFang SC"
       ];
       monospace = [
-        "MonaspiceNe Nerd Font Mono"
+        "CaskaydiaCove Nerd Font"
       ];
       emoji = [
         "Apple Color Emoji"

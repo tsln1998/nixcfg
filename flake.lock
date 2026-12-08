@@ -41,6 +41,26 @@
         "type": "github"
       }
     },
+    "cjk-fonts": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796718150,
+        "narHash": "sha256-bD6L/0tHR19+p+I4J5XIocxbkqCVLtrzLM4WueXxzWk=",
+        "owner": "brsvh",
+        "repo": "chinese-fonts-overlay",
+        "rev": "624c5130d192493aacf2dd223dfdd9b81d6b924d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "brsvh",
+        "repo": "chinese-fonts-overlay",
+        "type": "github"
+      }
+    },
     "disko": {
       "inputs": {
         "nixpkgs": [
@@ -347,6 +367,7 @@
       "inputs": {
         "agenix": "agenix",
         "catppuccin": "catppuccin",
+        "cjk-fonts": "cjk-fonts",
         "disko": "disko",
         "firefox": "firefox",
         "flake-utils": "flake-utils",

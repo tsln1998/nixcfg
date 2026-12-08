@@ -4,7 +4,7 @@ with kdePackages;
 {
   services.desktopManager.plasma6 = {
     enable = true;
-    notoPackage = pkgs.noto-fonts-cjk-sans;
+    notoPackage = pkgs.emptyDirectory;
   };
 
   environment.plasma6.excludePackages = [
