@@ -66,9 +66,31 @@ in
       };
     };
 
-    plasma.launchers = {
-      icontasks = lib.mkOrder 40 [ "applications:Alacritty.desktop" ];
-      kickoff = lib.mkOrder 40 [ "Alacritty.desktop" ];
+    plasma = {
+      launchers = {
+        icontasks = lib.mkOrder 40 [ "applications:Alacritty.desktop" ];
+        kickoff = lib.mkOrder 40 [ "Alacritty.desktop" ];
+      };
+
+      window-rules = [
+        {
+          description = "Alacritty 的窗口设置";
+          match = {
+            window-class = {
+              value = "Alacritty";
+              type = "substring";
+              match-whole = true;
+            };
+            window-types = [ "normal" ];
+          };
+          apply = {
+            decocolor = {
+              value = "BreezeDark";
+              apply = "force";
+            };
+          };
+        }
+      ];
     };
   };
 }

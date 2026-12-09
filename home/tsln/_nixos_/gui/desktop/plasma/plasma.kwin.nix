@@ -11,7 +11,7 @@
             TopLeft = "";
           };
           TabBox = {
-            LayoutName = "sidebar";
+            LayoutName = "thumbnail_grid";
           };
           Windows = {
             RollOverDesktops = true;
@@ -28,26 +28,6 @@
           };
         };
       };
-
-      window-rules = [
-        {
-          description = "Alacritty 的窗口设置";
-          match = {
-            window-class = {
-              value = "Alacritty";
-              type = "substring";
-              match-whole = true;
-            };
-            window-types = [ "normal" ];
-          };
-          apply = {
-            decocolor = {
-              value = "BreezeDark";
-              apply = "force";
-            };
-          };
-        }
-      ];
     };
   };
 }
