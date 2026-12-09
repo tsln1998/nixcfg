@@ -145,7 +145,7 @@ in
 
       # Markdown
       markdown_preview = {
-        limit_content_width = false;
+        max_width = 1400;
       };
 
       # Trust all Git worktrees
