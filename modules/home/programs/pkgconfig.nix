@@ -28,7 +28,7 @@ in
       cfg.package
     ];
 
-    home.sessionVariables = lib.optionals (cfg.paths != [ ]) {
+    home.sessionVariables = lib.optionalAttrs (cfg.paths != [ ]) {
       PKG_CONFIG_PATH = lib.concatStringsSep ":" cfg.paths;
     };
   };
