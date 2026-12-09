@@ -14,6 +14,19 @@ let
       defaultFonts.sansSerif ++ defaultFonts.emoji
     );
   };
+
+  catppuccin = builtins.fromJSON (
+    builtins.readFile (
+      builtins.fetchurl {
+        url = "https://raw.githubusercontent.com/catppuccin/zed/4314cb05c74d141b7962290a41d6087e8c0ad02f/themes/catppuccin-mauve.json";
+        sha256 = "sha256-uPE9yx6RT1WWZszww5+iLZ0IrruEYddfiOBaA7uewbE=";
+      }
+    )
+  );
+
+  theme = lib.findFirst (
+    theme: theme.name == "Catppuccin Mocha"
+  ) (throw "Catppuccin Mocha is missing from the pinned Zed theme file") catppuccin.themes;
 in
 {
   programs.zed-editor = {
@@ -44,7 +57,7 @@ in
       # Use JetBrains keybindings
       base_keymap = "JetBrains";
 
-      # theme
+      # Themes
       icon_theme = "Material Icon Theme";
 
       theme = {
@@ -99,6 +112,10 @@ in
         font_family = fonts.primary;
         font_fallbacks = fonts.fallbacks;
         show_count_badge = true;
+      };
+
+      theme_overrides = {
+        "One Light" = lib.filterAttrs (name: _: lib.hasPrefix "terminal." name) theme.style;
       };
 
       # Panels
