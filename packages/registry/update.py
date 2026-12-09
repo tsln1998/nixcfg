@@ -38,7 +38,7 @@ def fetch_page(
     url: str, context: ssl.SSLContext, token: str = ""
 ) -> tuple[dict, str | None]:
     """Return the JSON body and the raw Link header of a registry response."""
-    headers = {"User-Agent": "nixos-managed-registry-updater"}
+    headers = {"User-Agent": "nixos-registry-updater"}
     if token:
         headers["Authorization"] = f"Bearer {token}"
 
@@ -128,7 +128,7 @@ def write_images(images: dict[str, Image]) -> None:
     """Replace the JSON atomically so a failed run never leaves it half written."""
     content = json.dumps(images, indent=2, sort_keys=True) + "\n"
     with tempfile.TemporaryDirectory(
-        prefix=".managed-registry-update-", dir=UPDATE_PATH.parent
+        prefix=".registry-update-", dir=UPDATE_PATH.parent
     ) as directory:
         temporary_path = Path(directory) / UPDATE_PATH.name
         temporary_path.write_text(content, encoding="utf-8")

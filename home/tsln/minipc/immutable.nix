@@ -117,9 +117,6 @@
       # LibreOffice
       ".config/libreoffice"
 
-      # Pi
-      ".pi"
-
       # Podman and Docker
       ".docker"
       ".local/share/containers"
@@ -178,9 +175,6 @@
 
       # Kubernetes
       ".kube/cache"
-
-      # RTK
-      ".local/share/rtk"
 
       # Treefmt
       ".cache/treefmt"

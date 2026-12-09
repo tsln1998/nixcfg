@@ -12,7 +12,6 @@ let
   #  x.y.z -> 上游版本低于此版本时，使用 unstable 替代
   versions = {
     codex = null;
-    pi-coding-agent = null;
   };
 in
 lib.mapAttrs (

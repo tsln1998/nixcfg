@@ -19,7 +19,7 @@ in
 
     tag = lib.mkOption {
       type = lib.types.str;
-      default = pkgs.managed-registry.cloudflare-warp.tag;
+      default = pkgs.registry.cloudflare-warp.tag;
       description = "Cloudflare WARP image tag";
     };
 
@@ -73,7 +73,7 @@ in
       virtualisation.oci-containers.containers.${cfg.name} = {
         serviceName = cfg.name;
 
-        image = "${pkgs.managed-registry.cloudflare-warp.repo}:${cfg.tag}";
+        image = "${pkgs.registry.cloudflare-warp.repo}:${cfg.tag}";
 
         ports = [
           "${cfg.listen}:${toString cfg.port}:1080"

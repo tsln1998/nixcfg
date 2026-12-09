@@ -26,7 +26,7 @@ in
 
   # SubStore service configuration
   virtualisation.oci-containers.containers.${name} = {
-    image = pkgs.managed-registry.substore.ref;
+    image = pkgs.registry.substore.ref;
 
     serviceName = name;
 

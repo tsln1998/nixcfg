@@ -9,11 +9,8 @@ in
 
   govault = pkgs.callPackage ./govault { };
 
-  # Managed npm package specifications.
-  managed-npm = pkgs.callPackage ./managed-npm { };
-
   # Managed container image references.
-  managed-registry = pkgs.callPackage ./managed-registry { };
+  registry = pkgs.callPackage ./registry { };
 }
 // lib.optionalAttrs hostPlatform.isLinux {
   # Catppuccin color schemes for Konsole.

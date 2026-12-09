@@ -26,7 +26,7 @@ in
 
   # Magpie service configuration
   virtualisation.oci-containers.containers.${name} = {
-    image = pkgs.managed-registry.magpie.ref;
+    image = pkgs.registry.magpie.ref;
 
     serviceName = name;
 
