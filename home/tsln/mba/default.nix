@@ -7,7 +7,7 @@
       "home/tsln/_common_/cli/monitors"
       "home/tsln/_common_/cli/replacements"
       "home/tsln/_common_/dev/agents/herdr.nix"
-      "home/tsln/_common_/dev/languages/nodejs.nix"
+      "home/tsln/_common_/dev/editors/vscode/base.nix"
       "home/tsln/_common_/dev/programs/git.nix"
       "home/tsln/_common_/dev/programs/direnv.nix"
       "home/tsln/_common_/themes"
