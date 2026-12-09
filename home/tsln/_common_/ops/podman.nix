@@ -1,7 +1,4 @@
 { pkgs, ... }:
-let
-  DOCKER_HOST = "unix://$XDG_RUNTIME_DIR/podman/podman.sock";
-in
 {
   services.podman = {
     enable = true;
@@ -15,49 +12,12 @@ in
     };
   };
 
-  # Enable podman docker compatibly
-  home = {
-    packages = [
-      pkgs.podman
-      pkgs.podman-compose
-      pkgs.docker-client
-    ];
+  home.packages = [
+    pkgs.podman-compose
+  ];
 
-    sessionVariables = {
-      inherit DOCKER_HOST;
-    };
-  };
-
-  # Take over the symlink previously created by enablePodmanSocket.
-  xdg.configFile = {
-    "systemd/user/sockets.target.wants/podman.socket" = {
-      force = true;
-    };
-  };
-
-  # Enable the API socket and periodic cleanup.
   systemd = {
     user = {
-      sessionVariables = {
-        inherit DOCKER_HOST;
-      };
-
-      sockets = {
-        podman = {
-          Unit = {
-            Description = "Podman API Socket";
-            Documentation = [ "man:podman-system-service(1)" ];
-          };
-          Socket = {
-            ListenStream = "%t/podman/podman.sock";
-            SocketMode = "0660";
-          };
-          Install = {
-            WantedBy = [ "sockets.target" ];
-          };
-        };
-      };
-
       services = {
         podman-resource-prune = {
           Unit = {
