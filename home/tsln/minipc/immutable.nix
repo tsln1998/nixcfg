@@ -67,9 +67,6 @@
       ".cache/LarkShell"
       ".config/LarkShell"
 
-      # Flutter
-      ".pub-cache"
-
       # Fontconfig
       ".cache/fontconfig"
 
@@ -166,9 +163,6 @@
       # Mesa Shaders
       ".cache/mesa_shader_cache"
       ".cache/radv_builtin_shaders"
-
-      # Android
-      ".android"
 
       # Beads
       ".beads"
