@@ -19,6 +19,9 @@
     tmux.enable = lib.mkDefault true;
     tmux.flavor = lib.mkDefault "mocha";
 
+    nvim.enable = lib.mkDefault true;
+    nvim.flavor = lib.mkDefault "mocha";
+
     zellij.enable = lib.mkDefault true;
     zellij.flavor = lib.mkDefault "mocha";
 
@@ -33,9 +36,6 @@
 
     delta.enable = lib.mkDefault true;
     delta.flavor = lib.mkDefault "mocha";
-
-    helix.enable = lib.mkDefault true;
-    helix.flavor = lib.mkDefault "mocha";
 
     zsh-syntax-highlighting.enable = lib.mkDefault true;
     zsh-syntax-highlighting.flavor = lib.mkDefault "mocha";

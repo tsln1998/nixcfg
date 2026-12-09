@@ -18,7 +18,6 @@ in
         "wheel"
         "docker"
         "podman"
-        "librepods"
         "networkmanager"
       ];
       hashedPassword = "$y$j9T$7ZDX/Kx5J2vtL9GZV7q0s.$SM.SCMBXk7MCgfpRF5omWWOYPPeRq0qeaarLLNEBn5A";
