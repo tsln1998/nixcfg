@@ -87,10 +87,6 @@ in
       "local" = {
         onCalendar = "hourly";
         settings = {
-          # Keep all snapshots for 7 days, plus weekly history for 4 weeks
-          # and monthly history for 6 months.
-          snapshot_preserve = "7d 4w 6m";
-          snapshot_preserve_min = "7d";
           timestamp_format = "long";
           volume = {
             ${mountpoint} = {
@@ -98,12 +94,18 @@ in
               subvolume = {
                 "@nix" = {
                   snapshot_create = "onchange";
+                  snapshot_preserve = "7d 4w";
+                  snapshot_preserve_min = "7d";
                 };
                 "@boot" = {
                   snapshot_create = "onchange";
+                  snapshot_preserve = "7d 4w";
+                  snapshot_preserve_min = "7d";
                 };
                 "@persist" = {
                   snapshot_create = "always";
+                  snapshot_preserve = "7d 4w 6m";
+                  snapshot_preserve_min = "7d";
                 };
               };
             };
