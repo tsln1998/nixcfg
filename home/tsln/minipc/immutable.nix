@@ -156,7 +156,6 @@
 
       # KDE Plasma
       ".local/share/ark"
-      ".local/share/baloo"
       ".local/share/gwenview"
       ".local/share/kate"
       ".local/share/klipper"

@@ -25,8 +25,8 @@
     # Allow performance profiling
     "kernel.perf_event_paranoid" = 1;
     "kernel.kptr_restrict" = 0;
-    # Lower zram priority
-    "vm.swappiness" = 15;
+    # Treat zram swap and filesystem paging as having equal I/O cost.
+    "vm.swappiness" = 100;
   };
 
   boot.extraModprobeConfig = lib.concatStringsSep "\n" [
