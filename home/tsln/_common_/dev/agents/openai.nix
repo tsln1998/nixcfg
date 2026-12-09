@@ -9,9 +9,8 @@ let
   inherit (config.home) username homeDirectory;
 in
 {
-  home.packages = [
-    pkgs.codex
-  ];
+  programs.codex.enable = true;
+  programs.codex.package = pkgs.codex;
 
   home.file = {
     ".codex/auth.json" = {
