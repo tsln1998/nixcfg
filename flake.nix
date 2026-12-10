@@ -17,7 +17,6 @@
     treefmt-nix.url = "github:numtide/treefmt-nix";
     treefmt-nix.inputs.nixpkgs.follows = "nixpkgs";
 
-    systems.url = "github:nix-systems/triplet";
     hardware.url = "github:nixos/nixos-hardware";
     hardware.inputs.nixpkgs.follows = "nixpkgs";
 
@@ -32,7 +31,7 @@
     impermanence.inputs.home-manager.follows = "home-manager";
 
     flake-utils.url = "github:numtide/flake-utils";
-    flake-utils.inputs.systems.follows = "systems";
+    flake-utils.inputs.systems.url = "github:nix-systems/triplet";
 
     home-manager.url = "github:nix-community/home-manager/release-26.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
