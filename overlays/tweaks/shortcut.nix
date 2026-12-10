@@ -10,6 +10,17 @@ let
   '';
 in
 {
+  wrapNeovimUnstable =
+    neovim: config:
+    (prev.wrapNeovimUnstable neovim config).overrideAttrs (
+      old:
+      (lib.optionalAttrs prev.stdenv.hostPlatform.isLinux {
+        postFixup = (old.postFixup or "") + ''
+          rm -f "$out/share/applications/nvim.desktop"
+        '';
+      })
+    );
+
   feishu = prev.feishu.overrideAttrs (
     old:
     (lib.optionalAttrs prev.stdenv.hostPlatform.isLinux {
