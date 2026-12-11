@@ -1,5 +1,10 @@
 {
   nixConfig = {
+    substituters = [
+      "https://cache.nixos.org"
+      "https://mirrors.ustc.edu.cn/nix-channels/store"
+      "https://mirrors.tuna.tsinghua.edu.cn/nix-channels/store"
+    ];
     extra-substituters = [
       "https://cache.numtide.com"
       "https://nix-community.cachix.org"

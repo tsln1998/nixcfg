@@ -9,9 +9,14 @@
   imports = tools.scan ./.;
 
   nix = {
-    package = lib.mkDefault pkgs.lixPackageSets.lix_2_95.lix;
+    package = lib.mkDefault pkgs.lixPackageSets.stable.lix;
 
     settings = {
+      substituters = [
+        "https://cache.nixos.org"
+        "https://mirrors.ustc.edu.cn/nix-channels/store"
+        "https://mirrors.tuna.tsinghua.edu.cn/nix-channels/store"
+      ];
       experimental-features = [
         "nix-command"
         "flakes"

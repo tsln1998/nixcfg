@@ -30,10 +30,31 @@ stdenvNoCC.mkDerivation {
   installPhase = ''
     runHook preInstall
 
-    mkdir -p $out
-    cp -R bin codex-package.json codex-path codex-resources $out/
+    mkdir -p "$out"
+    cp -a . "$out/"
 
     runHook postInstall
+  '';
+
+  installCheckPhase = ''
+    runHook preInstallCheck
+
+    # Check package manifest
+    test -s "$out/codex-package.json"
+
+    # Check main executable
+    "$out/bin/codex" --version
+    "$out/bin/codex" --help > /dev/null
+
+    # Check companion executables
+    "$out/bin/codex-code-mode-host" --help > /dev/null
+    "$out/bin/codex-exec-server" --help > /dev/null
+
+    # Check bundled dependencies
+    "$out/codex-path/rg" --version
+    "$out/codex-resources/bwrap" --version
+
+    runHook postInstallCheck
   '';
 
   postInstall = lib.optionalString installShellCompletions ''
