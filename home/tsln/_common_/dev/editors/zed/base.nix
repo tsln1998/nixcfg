@@ -123,7 +123,7 @@ in
         dock = "left";
         group_by = "staging";
         folder_indicator = "both";
-        entry_primary_click_action = "file_diff";
+        entry_primary_click_action = "project_diff";
         file_icons = true;
         tree_view = true;
         show_count_badge = true;

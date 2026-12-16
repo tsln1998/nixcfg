@@ -81,28 +81,6 @@
         "type": "github"
       }
     },
-    "firefox": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "dir": "pkgs/firefox-addons",
-        "lastModified": 1796011358,
-        "narHash": "sha256-c7B0X0k8Jo61Ou+sVjozOwnGEJqJ/wm3KYYutEFR5QI=",
-        "owner": "rycee",
-        "repo": "nur-expressions",
-        "rev": "27f0728ef325c41a7461534478bf933ba023a079",
-        "type": "gitlab"
-      },
-      "original": {
-        "dir": "pkgs/firefox-addons",
-        "owner": "rycee",
-        "repo": "nur-expressions",
-        "type": "gitlab"
-      }
-    },
     "flake-utils": {
       "inputs": {
         "systems": "systems"
@@ -367,7 +345,6 @@
         "catppuccin": "catppuccin",
         "cjk-fonts": "cjk-fonts",
         "disko": "disko",
-        "firefox": "firefox",
         "flake-utils": "flake-utils",
         "hardware": "hardware",
         "home-manager": "home-manager",
