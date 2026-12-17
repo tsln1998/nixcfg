@@ -54,13 +54,12 @@ stdenvNoCC.mkDerivation (
   }
   // lib.optionalAttrs stdenvNoCC.hostPlatform.isLinux {
     nativeBuildInputs = [
+      desktop-file-utils
       patchelf
       wrapGAppsHook4
     ];
 
     buildInputs = [ gtk4 ];
-
-    nativeInstallCheckInputs = [ desktop-file-utils ];
 
     dontWrapGApps = true;
     doInstallCheck = true;
@@ -74,8 +73,15 @@ stdenvNoCC.mkDerivation (
       ln -s "$out/opt/govault/GoVault" "$out/bin/govault"
       ln -s "$out/opt/govault/gv" "$out/bin/gv"
 
-      substituteInPlace "$out/share/applications/dev.txchen.govault.desktop" \
-        --replace-fail /opt/govault/GoVault "$out/bin/govault"
+      desktop="$out/share/applications/dev.txchen.govault.desktop"
+      substituteInPlace "$desktop" --replace-fail /opt/govault/GoVault "$out/bin/govault"
+
+      if ! grep -Eq '^[[:space:]]*Comment(\[[^]]+\])?[[:space:]]*=' "$desktop"; then
+        LC_ALL=C.UTF-8 desktop-file-edit \
+          --set-key=Comment --set-value="Manage passwords with Vaultwarden or Bitwarden-compatible servers" \
+          --set-key='Comment[zh_CN]' --set-value="通过 Vaultwarden 或兼容 Bitwarden 的服务器管理密码" \
+          "$desktop"
+      fi
 
       runHook postInstall
     '';

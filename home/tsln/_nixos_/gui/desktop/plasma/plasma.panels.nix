@@ -124,7 +124,6 @@ in
                 "cpu/all/usage"
               ];
               lowPrioritySensorIds = lib.toJSON [
-                "cpu/all/cpuCount"
                 "cpu/all/coreCount"
               ];
               totalSensors = lib.toJSON [

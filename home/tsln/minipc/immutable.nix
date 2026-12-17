@@ -85,9 +85,6 @@
       ".local/share/dev.txchen.govault"
       ".local/state/dev.txchen.govault"
 
-      # Gradle
-      ".gradle"
-
       # Herdr
       ".config/herdr"
       ".local/state/herdr"

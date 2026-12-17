@@ -36,6 +36,8 @@ stdenvNoCC.mkDerivation {
     runHook postInstall
   '';
 
+  doInstallCheck = stdenvNoCC.buildPlatform.canExecute stdenvNoCC.hostPlatform;
+
   installCheckPhase = ''
     runHook preInstallCheck
 
@@ -50,9 +52,13 @@ stdenvNoCC.mkDerivation {
     "$out/bin/codex-code-mode-host" --help > /dev/null
     "$out/bin/codex-exec-server" --help > /dev/null
 
-    # Check bundled dependencies
+    # Check bundled ripgrep
     "$out/codex-path/rg" --version
-    "$out/codex-resources/bwrap" --version
+
+    # Check bubblewrap, bundled only on Linux
+    ${lib.optionalString stdenvNoCC.hostPlatform.isLinux ''
+      "$out/codex-resources/bwrap" --version
+    ''}
 
     runHook postInstallCheck
   '';
