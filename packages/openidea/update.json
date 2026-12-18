@@ -1,0 +1,17 @@
+{
+  "platforms": {
+    "aarch64-darwin": {
+      "hash": "sha256-hnYUNhnUW72hOASgjtAM556dnk++SUlprv16Co0+r9I=",
+      "url": "https://github.com/l0ng-ai/openidea/releases/download/v0.1.61/OpenIDEA_aarch64.app.tar.gz"
+    },
+    "aarch64-linux": {
+      "hash": "sha256-IEhje5JTEkPywIX4TtsCIDy56G/Twc/mZ95tUpwZGVE=",
+      "url": "https://github.com/l0ng-ai/openidea/releases/download/v0.1.61/OpenIDEA_0.1.61_arm64.deb"
+    },
+    "x86_64-linux": {
+      "hash": "sha256-e4hOdjIlXA/VDMGDAn5wUXTGYfYat16anQhOB6Y2xN8=",
+      "url": "https://github.com/l0ng-ai/openidea/releases/download/v0.1.61/OpenIDEA_0.1.61_amd64.deb"
+    }
+  },
+  "version": "0.1.61"
+}

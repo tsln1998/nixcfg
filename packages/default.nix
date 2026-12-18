@@ -9,6 +9,8 @@ in
 
   govault = pkgs.callPackage ./govault { };
 
+  openidea = pkgs.callPackage ./openidea { };
+
   # Managed container image references.
   registry = pkgs.callPackage ./registry { };
 }
