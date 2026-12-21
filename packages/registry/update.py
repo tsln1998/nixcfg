@@ -32,6 +32,7 @@ class Image(TypedDict):
     repo: str
     tag: str
     tag_prefix: str
+    locked: bool
 
 
 def fetch_page(
@@ -152,6 +153,10 @@ def main() -> int:
 
     for name, image in images.items():
         try:
+            if image.get("locked", False):
+                print(f"{name}: {image['tag']} is locked")
+                continue
+
             latest = newest_tag(list_tags(image["repo"], context), image)
             if latest is None:
                 raise ValueError("no tag matches tag_prefix")

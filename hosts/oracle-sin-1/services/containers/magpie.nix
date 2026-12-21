@@ -58,4 +58,34 @@ in
       secrets."hosts/${hostName}/${name}/config.env".file
     ];
   };
+
+  systemd.services."${name}-update" = {
+    description = "Update the ${name} container image";
+    wants = [ "${name}.service" ];
+    after = [ "${name}.service" ];
+
+    serviceConfig = {
+      Type = "oneshot";
+      ExecStart = pkgs.writeShellApplication {
+        name = "${name}-update";
+        runtimeInputs = [
+          config.virtualisation.podman.package
+          config.systemd.package
+        ];
+        text = ''
+          podman pull ${pkgs.registry.magpie.ref}
+          systemctl restart ${name}.service
+        '';
+      };
+    };
+  };
+
+  systemd.timers."${name}-update" = {
+    wantedBy = [ "timers.target" ];
+    timerConfig = {
+      OnCalendar = "*-*-* 05:00:00";
+      Persistent = true;
+      Unit = "${name}-update.service";
+    };
+  };
 }

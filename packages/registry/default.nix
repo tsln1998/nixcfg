@@ -5,7 +5,7 @@
 let
   # Single source of truth, see update.json and update.py in this directory.
   images = lib.mapAttrs (_: image: {
-    inherit (image) repo tag;
+    inherit (image) repo tag locked;
     ref = "${image.repo}:${image.tag}";
   }) (builtins.fromJSON (builtins.readFile ./update.json));
 in
