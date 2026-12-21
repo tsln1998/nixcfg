@@ -2,6 +2,7 @@ _: {
   homebrew.enable = true;
   homebrew.casks = [
     { name = "qq"; }
+    { name = "zed"; }
     { name = "keka"; }
     { name = "eudic"; }
     { name = "wechat"; }
@@ -15,6 +16,8 @@ _: {
     { name = "google-chrome"; }
     { name = "tailscale-app"; }
     { name = "keepingyouawake"; }
+    { name = "microsoft-word"; }
+    { name = "microsoft-excel"; }
     { name = "visual-studio-code"; }
     { name = "homebrew/flcash/flclash"; }
     { name = "homebrew/govault/govault"; }

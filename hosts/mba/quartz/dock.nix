@@ -30,6 +30,9 @@ _: {
         app = "/Applications/Visual Studio Code.app";
       }
       {
+        app = "/Applications/Zed.app";
+      }
+      {
         app = "/Applications/GoVault.app";
       }
       {
@@ -40,6 +43,12 @@ _: {
       }
       {
         app = "/Applications/Notion.app";
+      }
+      {
+        app = "/Applications/Microsoft Word.app";
+      }
+      {
+        app = "/Applications/Microsoft Excel.app";
       }
       {
         app = "/Applications/Eudic.app";
