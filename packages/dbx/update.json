@@ -1,0 +1,13 @@
+{
+  "platforms": {
+    "aarch64-linux": {
+      "hash": "sha256-1mrygFZfvmfx9XWl4DEkignT6ROdATgAeFFobaWCQ8M=",
+      "url": "https://github.com/t8y2/dbx/releases/download/v0.6.84/DBX_0.6.84_arm64.deb"
+    },
+    "x86_64-linux": {
+      "hash": "sha256-zVam47znA009JoTlNclk7l4/qtOCAm0Smx2P3k5jqHc=",
+      "url": "https://github.com/t8y2/dbx/releases/download/v0.6.84/DBX_0.6.84_amd64.deb"
+    }
+  },
+  "version": "0.6.84"
+}

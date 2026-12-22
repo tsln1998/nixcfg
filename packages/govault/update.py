@@ -23,8 +23,6 @@ UPDATE_PATH = Path(__file__).resolve().with_name("update.json")
 PLATFORM_SUFFIXES = {
     "x86_64-linux": "linux-x64.pkg.tar.gz",
     "aarch64-linux": "linux-arm64.pkg.tar.gz",
-    "x86_64-darwin": "macos-x64.dmg",
-    "aarch64-darwin": "macos-arm64.dmg",
 }
 
 

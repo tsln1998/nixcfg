@@ -54,9 +54,6 @@ _: {
         app = "/Applications/Eudic.app";
       }
       {
-        app = "/Applications/Nix Apps/Aictionary.app";
-      }
-      {
         app = "/Applications/Google Drive.app";
       }
       {

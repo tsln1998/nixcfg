@@ -23,7 +23,6 @@ UPDATE_PATH = Path(__file__).resolve().with_name("update.json")
 PLATFORM_ASSETS = {
     "x86_64-linux": "OpenIDEA_{version}_amd64.deb",
     "aarch64-linux": "OpenIDEA_{version}_arm64.deb",
-    "aarch64-darwin": "OpenIDEA_aarch64.app.tar.gz",
 }
 
 

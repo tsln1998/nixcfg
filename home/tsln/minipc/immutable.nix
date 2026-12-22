@@ -57,6 +57,9 @@
       ".cache/codex-runtimes"
       ".local/state/codex"
 
+      # DBX
+      ".local/share/com.dbx.app"
+
       # Direnv
       ".local/share/direnv/allow"
 
