@@ -4,6 +4,12 @@ _: {
     autocd = false;
     defaultKeymap = "emacs";
 
+    envExtra = ''
+      if [[ -o interactive ]]; then
+        bindkey -e
+      fi
+    '';
+
     initContent = ''
       setopt nullglob
 

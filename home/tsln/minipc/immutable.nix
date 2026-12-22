@@ -114,6 +114,10 @@
       # LibreOffice
       ".config/libreoffice"
 
+      # OpenIDEA
+      ".config/ai.l0ng.openidea"
+      ".local/share/ai.l0ng.openidea"
+
       # Podman and Docker
       ".docker"
       ".local/share/containers"
