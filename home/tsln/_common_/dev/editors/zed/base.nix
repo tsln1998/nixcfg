@@ -182,7 +182,7 @@ in
           "f12" = "editor::GoToDefinition";
         };
       }
-      # Toggle diff viewer (like vscode)
+      # Toggle diff viewer
       {
         context = "Editor && multibuffer";
         bindings = {

@@ -17,15 +17,7 @@
 
   nixpkgs.config.allowUnfreePackages = [
     "feishu"
-  ]
-  ++ [
-    # Visual Studio Code
-    "vscode"
-    "vscode-extension-ms-vscode-cpptools"
-    "vscode-extension-ms-vscode-remote-remote-ssh"
-    "vscode-extension-MS-python-vscode-pylance"
-  ]
-  ++ [
+
     # Chromium DRM
     "chromium"
     "chromium-unwrapped"

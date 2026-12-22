@@ -18,7 +18,6 @@ _: {
     { name = "keepingyouawake"; }
     { name = "microsoft-word"; }
     { name = "microsoft-excel"; }
-    { name = "visual-studio-code"; }
     { name = "homebrew/flcash/flclash"; }
     { name = "homebrew/govault/govault"; }
   ];

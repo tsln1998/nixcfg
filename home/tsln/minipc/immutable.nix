@@ -133,12 +133,6 @@
       # VLC
       ".config/vlc"
 
-      # VS Code (included remote access)
-      ".vscode"
-      ".vscode-server"
-      ".vscode-shared"
-      ".config/Code"
-
       # Zed
       ".local/share/zed"
 

@@ -27,9 +27,6 @@ _: {
         app = "/Applications/Ghostty.app";
       }
       {
-        app = "/Applications/Visual Studio Code.app";
-      }
-      {
         app = "/Applications/Zed.app";
       }
       {

@@ -69,9 +69,6 @@
     catppuccin.url = "github:catppuccin/nix/release-26.11";
     catppuccin.inputs.nixpkgs.follows = "nixpkgs";
 
-    vscode.url = "github:nix-community/nix-vscode-extensions";
-    vscode.inputs.nixpkgs.follows = "nixpkgs";
-
     cjk-fonts.url = "github:brsvh/chinese-fonts-overlay";
     cjk-fonts.inputs.nixpkgs.follows = "nixpkgs";
   };

@@ -24,7 +24,6 @@ __pycache__
 .direnv
 
 # Ignore editor files
-.vscode/*
 .zed/*
 
 # Ignore markdowns
