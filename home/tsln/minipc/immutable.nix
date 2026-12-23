@@ -118,9 +118,8 @@
       ".config/ai.l0ng.openidea"
       ".local/share/ai.l0ng.openidea"
 
-      # Podman and Docker
+      # Docker
       ".docker"
-      ".local/share/containers"
 
       # Python and uv
       ".cache/pip"
