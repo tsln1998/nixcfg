@@ -1,13 +1,13 @@
 {
   "platforms": {
     "aarch64-linux": {
-      "hash": "sha256-IEhje5JTEkPywIX4TtsCIDy56G/Twc/mZ95tUpwZGVE=",
-      "url": "https://github.com/l0ng-ai/openidea/releases/download/v0.1.61/OpenIDEA_0.1.61_arm64.deb"
+      "hash": "sha256-Yv/SClc2XPJ+W9ZrF9VZDldiDwhxcxn9+AkwYuWIJP0=",
+      "url": "https://github.com/l0ng-ai/openidea/releases/download/v0.1.62/OpenIDEA_0.1.62_arm64.deb"
     },
     "x86_64-linux": {
-      "hash": "sha256-e4hOdjIlXA/VDMGDAn5wUXTGYfYat16anQhOB6Y2xN8=",
-      "url": "https://github.com/l0ng-ai/openidea/releases/download/v0.1.61/OpenIDEA_0.1.61_amd64.deb"
+      "hash": "sha256-ErZ9K7V6e4DY5plcl29hChxJnUtWCc87gOwhTp19i1Y=",
+      "url": "https://github.com/l0ng-ai/openidea/releases/download/v0.1.62/OpenIDEA_0.1.62_amd64.deb"
     }
   },
-  "version": "0.1.61"
+  "version": "0.1.62"
 }

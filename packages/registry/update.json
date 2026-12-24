@@ -1,20 +1,20 @@
 {
   "cloudflare-warp": {
-    "repo": "docker.io/caomingjun/warp",
     "locked": false,
+    "repo": "docker.io/caomingjun/warp",
     "tag": "slim-2026.9.3927.0-2.12.0",
     "tag_prefix": "slim-"
   },
   "magpie": {
-    "repo": "ghcr.io/yetone/magpie",
     "locked": true,
+    "repo": "ghcr.io/yetone/magpie",
     "tag": "0.1",
     "tag_prefix": ""
   },
   "substore": {
-    "repo": "docker.io/xream/sub-store",
     "locked": false,
-    "tag": "2.44.51",
+    "repo": "docker.io/xream/sub-store",
+    "tag": "2.45.0",
     "tag_prefix": ""
   }
 }

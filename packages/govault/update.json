@@ -1,13 +1,13 @@
 {
   "platforms": {
     "aarch64-linux": {
-      "hash": "sha256-NtCrEsCBayEdOVjjrW7m2XPNOR34rshGQyPVv67Mp84=",
-      "url": "https://github.com/txchen/govault/releases/download/v0.9.6/govault-0.9.6-linux-arm64.pkg.tar.gz"
+      "hash": "sha256-0Hap+S8kIjNnnOa305gaZaTeRA+hQr1aKYW/0XdkSHk=",
+      "url": "https://github.com/txchen/govault/releases/download/v0.10.1/govault-0.10.1-linux-arm64.pkg.tar.gz"
     },
     "x86_64-linux": {
-      "hash": "sha256-U7o1qR5g+Bz/DuXaGSENJ5TCKNvVX7sLpoZGYff0YvE=",
-      "url": "https://github.com/txchen/govault/releases/download/v0.9.6/govault-0.9.6-linux-x64.pkg.tar.gz"
+      "hash": "sha256-LRRnLH7Rw+oKsBs/o/0zApmDfpCXzpSD2KavQfej538=",
+      "url": "https://github.com/txchen/govault/releases/download/v0.10.1/govault-0.10.1-linux-x64.pkg.tar.gz"
     }
   },
-  "version": "0.9.6"
+  "version": "0.10.1"
 }
