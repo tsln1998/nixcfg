@@ -1,5 +1,6 @@
 {
   config,
+  lib,
   pkgs,
   tools,
   ...
@@ -66,17 +67,19 @@ in
 
     serviceConfig = {
       Type = "oneshot";
-      ExecStart = pkgs.writeShellApplication {
-        name = "${name}-update";
-        runtimeInputs = [
-          config.virtualisation.podman.package
-          config.systemd.package
-        ];
-        text = ''
-          podman pull ${pkgs.registry.magpie.ref}
-          systemctl restart ${name}.service
-        '';
-      };
+      ExecStart = lib.getExe (
+        pkgs.writeShellApplication {
+          name = "${name}-update";
+          runtimeInputs = [
+            config.virtualisation.podman.package
+            config.systemd.package
+          ];
+          text = ''
+            podman pull ${pkgs.registry.magpie.ref}
+            systemctl restart ${name}.service
+          '';
+        }
+      );
     };
   };
 
