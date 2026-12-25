@@ -1,13 +1,18 @@
 { tools, ... }:
 {
   imports =
-    (map tools.relative [
-      "home/tsln/_common_/base"
-      "home/tsln/_common_/cli/shells"
-      "home/tsln/_common_/dev/programs/git.nix"
-      "home/tsln/_nixos_/base"
-    ])
-    ++ (tools.scan ./.);
+    map tools.relative [
+      "profiles/home/shared/cli/replacements/nh"
+      "profiles/home/shared/cli/shells/atuin"
+      "profiles/home/shared/cli/shells/starship"
+      "profiles/home/shared/cli/shells/tmux"
+      "profiles/home/shared/cli/shells/zsh"
+
+      "profiles/home/shared/dev/programs/git"
+
+      "profiles/home/nixos"
+    ]
+    ++ tools.scan ./.;
 
   home.stateVersion = "26.05";
 }

@@ -2,21 +2,18 @@
 {
   imports =
     map tools.relative [
-      "hosts/_common_/base"
-      "hosts/_common_/i18n"
-      "hosts/_common_/themes"
-      "hosts/_darwin_/base"
-      "hosts/_darwin_/gui"
-      "hosts/_darwin_/i18n"
-      "hosts/_darwin_/kernel"
-      "hosts/_darwin_/themes"
+      "profiles/os/darwin/desktop/quartz"
+      "profiles/os/darwin/display/loginwindow"
+      "profiles/os/darwin/i18n/timezone/HongKong"
+      "profiles/os/darwin/kernel/power"
+      "profiles/os/darwin/kernel/startup"
+      "profiles/os/darwin/kernel/updates"
+      "profiles/os/darwin/security/sudo"
+      "profiles/os/darwin/themes/catppuccin"
 
-      "users/_common_"
-      "users/_darwin_"
-
-      "users/tsln/general.nix"
+      "profiles/user/darwin/tsln"
     ]
-    ++ (tools.scan ./.);
+    ++ tools.scan ./.;
 
   system.stateVersion = 7;
 }

@@ -1,6 +1,7 @@
 _: [
   (import ./repos/unstable.nix _)
   (import ./repos/agenix.nix _)
+  (import ./repos/fenix.nix _)
   (import ./repos/fonts.nix _)
   (import ./repos/local.nix _)
   (import ./tweaks/shortcut.nix _)

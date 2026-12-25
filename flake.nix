@@ -38,6 +38,9 @@
     flake-utils.url = "github:numtide/flake-utils";
     flake-utils.inputs.systems.url = "github:nix-systems/triplet";
 
+    fenix.url = "github:nix-community/fenix";
+    fenix.inputs.nixpkgs.follows = "nixpkgs";
+
     home-manager.url = "github:nix-community/home-manager/release-26.11";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 

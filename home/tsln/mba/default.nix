@@ -1,23 +1,31 @@
 { tools, ... }:
 {
   imports =
-    (map tools.relative [
-      "home/tsln/_common_/base"
-      "home/tsln/_common_/cli/shells"
-      "home/tsln/_common_/cli/monitors"
-      "home/tsln/_common_/cli/replacements"
-      "home/tsln/_common_/dev/agents/herdr.nix"
-      "home/tsln/_common_/dev/editors/zed/base.nix"
-      "home/tsln/_common_/dev/editors/zed/profiles/nixd.nix"
-      "home/tsln/_common_/dev/programs/git.nix"
-      "home/tsln/_common_/dev/programs/direnv.nix"
-      "home/tsln/_common_/themes"
-      "home/tsln/_darwin_/base"
-      "home/tsln/_darwin_/gui"
-      "home/tsln/_darwin_/i18n"
-      "home/tsln/_darwin_/themes"
-    ])
-    ++ (tools.scan ./.);
+    map tools.relative [
+      "profiles/home/shared/cli/monitors/btop"
+      "profiles/home/shared/cli/monitors/fastfetch"
+      "profiles/home/shared/cli/monitors/htop"
+      "profiles/home/shared/cli/replacements/bat"
+      "profiles/home/shared/cli/replacements/eza"
+      "profiles/home/shared/cli/replacements/nh"
+      "profiles/home/shared/cli/replacements/zoxide"
+      "profiles/home/shared/cli/shells/atuin"
+      "profiles/home/shared/cli/shells/starship"
+      "profiles/home/shared/cli/shells/tmux"
+      "profiles/home/shared/cli/shells/zsh"
+
+      "profiles/home/shared/dev/agents/herdr"
+      "profiles/home/shared/dev/editors/zed/profiles/nixd"
+      "profiles/home/shared/dev/programs/direnv"
+      "profiles/home/shared/dev/programs/git"
+
+      "profiles/home/darwin/apps/ghostty"
+      "profiles/home/darwin/apps/govault/agent"
+      "profiles/home/darwin/apps/zed"
+      "profiles/home/darwin/i18n/zh_CN"
+      "profiles/home/darwin/themes/catppuccin"
+    ]
+    ++ tools.scan ./.;
 
   home.stateVersion = "26.05";
 }
