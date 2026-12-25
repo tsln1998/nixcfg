@@ -33,9 +33,6 @@ _: {
         app = "/Applications/GoVault.app";
       }
       {
-        app = "/System/Applications/Podcasts.app";
-      }
-      {
         app = "/Applications/ChatGPT.app";
       }
       {
@@ -46,9 +43,6 @@ _: {
       }
       {
         app = "/Applications/Microsoft Excel.app";
-      }
-      {
-        app = "/Applications/Eudic.app";
       }
       {
         app = "/Applications/Google Drive.app";

@@ -4,7 +4,6 @@ _: {
     { name = "qq"; }
     { name = "zed"; }
     { name = "keka"; }
-    { name = "eudic"; }
     { name = "wechat"; }
     { name = "feishu"; }
     { name = "notion"; }
