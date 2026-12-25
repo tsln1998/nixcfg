@@ -1,4 +1,5 @@
 {
+  config,
   lib,
   tools,
   ...
@@ -37,7 +38,7 @@
     btop.enable = lib.mkDefault true;
     btop.flavor = lib.mkDefault "mocha";
 
-    delta.enable = lib.mkDefault true;
+    delta.enable = lib.mkDefault config.programs.delta.enable;
     delta.flavor = lib.mkDefault "mocha";
 
     zsh-syntax-highlighting.enable = lib.mkDefault true;

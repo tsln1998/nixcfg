@@ -6,7 +6,7 @@
   ...
 }:
 {
-  imports = tools.scan ./.;
+  imports = tools.files ./.;
 
   nix = {
     package = lib.mkDefault pkgs.lixPackageSets.stable.lix;
@@ -32,11 +32,5 @@
     };
   };
 
-  nixpkgs = {
-    inherit overlays;
-    config = {
-      allowUnfree = false;
-      permittedInsecurePackages = [ ];
-    };
-  };
+  nixpkgs.overlays = overlays;
 }

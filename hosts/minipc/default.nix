@@ -8,6 +8,7 @@
 
       "profiles/os/nixos/desktop/plasma"
       "profiles/os/nixos/display/sddm"
+      "profiles/os/nixos/filesystems/btrfs"
       "profiles/os/nixos/i18n"
 
       "profiles/os/nixos/kernel/kmscon"

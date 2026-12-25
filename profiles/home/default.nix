@@ -18,6 +18,7 @@ in
     inputs.catppuccin.homeModules.catppuccin
     outputs.homeModules.default
   ]
+  ++ tools.parent ./.
   ++ tools.files ./.;
 
   home = {

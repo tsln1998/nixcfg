@@ -39,6 +39,7 @@
       "profiles/home/common/dev/programs/beads"
       "profiles/home/common/dev/programs/cloc"
       "profiles/home/common/dev/programs/codegraph"
+      "profiles/home/common/dev/programs/delta"
       "profiles/home/common/dev/programs/direnv"
       "profiles/home/common/dev/programs/fd"
       "profiles/home/common/dev/programs/git"

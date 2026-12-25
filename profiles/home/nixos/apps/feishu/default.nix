@@ -7,6 +7,8 @@
 {
   imports = tools.parent ./. ++ tools.files ./.;
 
+  nixpkgs.config.allowUnfreePackages = [ "feishu" ];
+
   home.packages = [
     pkgs.feishu
   ];

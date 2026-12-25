@@ -11,6 +11,7 @@
 
       "profiles/os/nixos/services/gitops"
       "profiles/os/nixos/services/openssh"
+      "profiles/os/nixos/virtualisation/podman"
 
       "profiles/user/tsln/nixos"
       "profiles/user/tsln/common/home"

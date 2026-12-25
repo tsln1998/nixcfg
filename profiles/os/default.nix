@@ -1,4 +1,4 @@
 { tools, ... }:
 {
-  imports = tools.files ./.;
+  imports = tools.parent ./. ++ tools.files ./.;
 }

@@ -8,6 +8,13 @@
 {
   imports = tools.parent ./. ++ tools.files ./.;
 
+  # Chromium DRM
+  nixpkgs.config.allowUnfreePackages = [
+    "chromium"
+    "chromium-unwrapped"
+    "widevine-cdm"
+  ];
+
   programs.chromium = {
     enable = true;
     package = pkgs.chromium.override {

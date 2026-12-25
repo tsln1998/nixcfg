@@ -1,5 +1,6 @@
 {
   inputs,
+  lib,
   outputs,
   tools,
   ...
@@ -14,6 +15,8 @@
   ]
   ++ tools.parent ./.
   ++ tools.files ./.;
+
+  programs.nano.enable = lib.mkDefault false;
 
   programs.nix-ld = {
     enable = true;
