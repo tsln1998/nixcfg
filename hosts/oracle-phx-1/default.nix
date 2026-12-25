@@ -2,19 +2,20 @@
 {
   imports =
     map tools.relative [
-      "hosts/_common_/base"
-      "hosts/_common_/i18n"
-      "hosts/_nixos_/base"
-      "hosts/_nixos_/kernel/bbr.nix"
-      "hosts/_nixos_/services/gitops.nix"
-      "hosts/_nixos_/services/openssh.nix"
+      "profiles/os/nixos"
 
-      "users/_common_"
-      "users/_nixos_"
+      "profiles/os/common/i18n/timezone"
 
-      "users/tsln"
+      "profiles/os/nixos/kernel/bbr"
+      "profiles/os/nixos/security/sudo"
+
+      "profiles/os/nixos/services/gitops"
+      "profiles/os/nixos/services/openssh"
+
+      "profiles/user/tsln/nixos"
+      "profiles/user/tsln/common/home"
     ]
-    ++ (tools.scan ./.);
+    ++ tools.scan ./.;
 
   system.stateVersion = "26.05";
 }

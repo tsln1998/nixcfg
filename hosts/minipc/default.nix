@@ -2,23 +2,26 @@
 {
   imports =
     map tools.relative [
-      "hosts/_common_/base"
-      "hosts/_common_/themes"
-      "hosts/_common_/i18n"
-      "hosts/_nixos_/base"
-      "hosts/_nixos_/i18n"
-      "hosts/_nixos_/gui"
-      "hosts/_nixos_/kernel/kmscon.nix"
-      "hosts/_nixos_/kernel/plymouth.nix"
-      "hosts/_nixos_/services/openssh.nix"
-      "hosts/_nixos_/themes"
+      "profiles/os/nixos"
 
-      "users/_common_"
-      "users/_nixos_"
+      "profiles/os/common/i18n"
 
-      "users/tsln"
+      "profiles/os/nixos/desktop/plasma"
+      "profiles/os/nixos/display/sddm"
+      "profiles/os/nixos/i18n"
+
+      "profiles/os/nixos/kernel/kmscon"
+      "profiles/os/nixos/kernel/plymouth"
+
+      "profiles/os/nixos/security/sudo"
+      "profiles/os/nixos/services/kpmcore"
+      "profiles/os/nixos/services/openssh"
+      "profiles/os/nixos/themes/catppuccin"
+
+      "profiles/user/tsln/nixos"
+      "profiles/user/tsln/common/home"
     ]
-    ++ (tools.scan ./.);
+    ++ tools.scan ./.;
 
   system.stateVersion = "26.05";
 }
