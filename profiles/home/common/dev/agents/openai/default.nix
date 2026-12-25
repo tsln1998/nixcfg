@@ -1,11 +1,11 @@
 {
   config,
   tools,
+  lib,
   pkgs,
   ...
 }:
 let
-  inherit (tools) relative;
   inherit (config.home) username homeDirectory;
 in
 {
@@ -20,9 +20,15 @@ in
     };
   };
 
-  age.secrets."users/${username}/codex/config.toml" = {
-    file = relative "secrets/users/${username}/codex/config.toml.age";
-    path = "${homeDirectory}/.codex/config.toml";
-    mode = "600";
-  };
+  age.secrets =
+    let
+      secret = tools.relative "secrets/users/${username}/codex/config.toml.age";
+    in
+    lib.optionalAttrs (builtins.pathExists secret) {
+      "users/${username}/codex/config.toml" = {
+        file = secret;
+        path = "${homeDirectory}/.codex/config.toml";
+        mode = "600";
+      };
+    };
 }

@@ -1,11 +1,11 @@
 {
+  lib,
   pkgs,
   config,
   tools,
   ...
 }:
 let
-  inherit (tools) relative;
   inherit (config.home) username homeDirectory;
 in
 {
@@ -15,9 +15,15 @@ in
     pkgs.kubectl
   ];
 
-  age.secrets."users/${username}/kube/config" = {
-    file = relative "secrets/users/${username}/kube/config.age";
-    path = "${homeDirectory}/.kube/config";
-    mode = "644";
-  };
+  age.secrets =
+    let
+      secret = tools.relative "secrets/users/${username}/kube/config.age";
+    in
+    lib.optionalAttrs (builtins.pathExists secret) {
+      "users/${username}/kube/config" = {
+        file = secret;
+        path = "${homeDirectory}/.kube/config";
+        mode = "644";
+      };
+    };
 }
