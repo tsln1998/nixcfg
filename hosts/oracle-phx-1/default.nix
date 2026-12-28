@@ -8,6 +8,9 @@
       "profiles/os/nixos/security/sudo"
       "profiles/os/nixos/services/gitops"
       "profiles/os/nixos/services/openssh"
+      "profiles/os/nixos/services/tailscale/exit"
+      "profiles/os/nixos/services/tailscale/relay"
+      "profiles/os/nixos/services/tailscale/ssh"
       "profiles/os/nixos/virtualisation/podman"
 
       "profiles/user/tsln/nixos/home"

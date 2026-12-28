@@ -10,7 +10,7 @@ in
 {
   imports = tools.parent ./. ++ tools.files ./.;
 
-  virtualisation.oci-containers.backend = lib.mkDefault "docker";
+  virtualisation.oci-containers.backend = lib.mkOptionDefault "docker";
 
   virtualisation.docker.enable = true;
   virtualisation.docker.enableOnBoot = true;

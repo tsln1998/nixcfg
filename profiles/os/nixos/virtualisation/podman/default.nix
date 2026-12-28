@@ -10,7 +10,9 @@ in
 {
   imports = tools.parent ./. ++ tools.files ./.;
 
-  virtualisation.oci-containers.backend = lib.mkForce "podman";
+  virtualisation.oci-containers.backend = lib.mkDefault "podman";
+
+  virtualisation.podman.enable = true;
 
   virtualisation.podman.autoPrune.enable = lib.mkDefault enable;
   virtualisation.podman.autoPrune.dates = lib.mkDefault "weekly";

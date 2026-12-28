@@ -62,8 +62,8 @@
       "profiles/home/nixos/apps/skanlite"
       "profiles/home/nixos/apps/vlc"
       "profiles/home/nixos/apps/zed"
-      "profiles/home/nixos/desktop/plasma/alaways-on"
-      "profiles/home/nixos/i18n/zh-CN"
+      "profiles/home/nixos/desktop/plasma/always-on"
+      "profiles/home/nixos/i18n/zh_CN"
       "profiles/home/nixos/themes/catppuccin"
     ]
     ++ tools.scan ./.;

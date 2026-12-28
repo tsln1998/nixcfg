@@ -14,6 +14,8 @@
       "profiles/os/nixos/security/sudo"
       "profiles/os/nixos/services/kpmcore"
       "profiles/os/nixos/services/openssh"
+      "profiles/os/nixos/services/tailscale/exit"
+      "profiles/os/nixos/services/tailscale/ssh"
       "profiles/os/nixos/themes/catppuccin"
       "profiles/os/nixos/virtualisation/docker"
 

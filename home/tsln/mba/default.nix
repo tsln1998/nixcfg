@@ -22,7 +22,7 @@
       "profiles/home/darwin/apps/ghostty"
       "profiles/home/darwin/apps/govault/agent"
       "profiles/home/darwin/apps/zed"
-      "profiles/home/darwin/i18n/zh-CN"
+      "profiles/home/darwin/i18n/zh_CN"
       "profiles/home/darwin/themes/catppuccin"
     ]
     ++ tools.scan ./.;

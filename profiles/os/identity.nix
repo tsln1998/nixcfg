@@ -8,8 +8,8 @@ let
   inherit (tools) relative;
   inherit (config.networking) hostName;
 
-  publicKeys = import (relative "secrets/agenix-keys.nix");
-  authorizedKeys = import (relative "secrets/authorized-keys.nix");
+  publicKeys = (import (relative "secrets/agenix-keys.nix")).hosts.${hostName} or [ ];
+  authorizedKeys = (import (relative "secrets/authorized-keys.nix")).hosts.${hostName} or null;
 in
 {
   age.secrets =
@@ -29,23 +29,17 @@ in
 
   environment.etc =
     # Public Keys
-    (lib.optionalAttrs (publicKeys ? hosts.${hostName}) {
+    (lib.optionalAttrs (publicKeys != [ ]) {
       "ssh/keys/ssh_host_ed25519_key.pub" = {
         mode = "0644";
-        text = lib.lists.head (
-          # generate public key
-          lib.optionals (publicKeys ? hosts.${hostName}) publicKeys.hosts.${hostName}
-        );
+        text = lib.head publicKeys;
       };
     })
     # Authorized Keys
-    // (lib.optionalAttrs (authorizedKeys ? hosts.${hostName}) {
+    // (lib.optionalAttrs (authorizedKeys != null) {
       "ssh/keys/authorized_keys" = {
         mode = "0644";
-        text = lib.strings.concatStringsSep "\n" (
-          # generate authorized_keys
-          lib.optionals (authorizedKeys ? hosts.${hostName}) authorizedKeys.hosts.${hostName}
-        );
+        text = lib.concatStringsSep "\n" authorizedKeys;
       };
     });
 }
