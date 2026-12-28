@@ -2,7 +2,7 @@
 {
   imports =
     map tools.relative [
-      "modules/common"
+      "modules/shared"
     ]
     ++ tools.scan ./.;
 }

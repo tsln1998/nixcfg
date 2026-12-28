@@ -4,7 +4,7 @@
     map tools.relative [
       "profiles/os/nixos"
 
-      "profiles/os/common/i18n/timezone"
+      "profiles/os/__base__/i18n/timezone"
 
       "profiles/os/nixos/kernel/bbr"
       "profiles/os/nixos/security/sudo"

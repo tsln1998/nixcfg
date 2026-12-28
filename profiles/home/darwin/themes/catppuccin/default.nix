@@ -6,7 +6,7 @@
 {
   imports =
     map tools.relative [
-      "profiles/home/common/themes/catppuccin"
+      "profiles/home/__base__/themes/catppuccin"
     ]
     ++ tools.parent ./.
     ++ tools.files ./.;

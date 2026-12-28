@@ -4,7 +4,7 @@
     map tools.relative [
       "profiles/os/nixos"
 
-      "profiles/os/common/i18n"
+      "profiles/os/__base__/i18n"
 
       "profiles/os/nixos/desktop/plasma"
       "profiles/os/nixos/display/sddm"

@@ -4,8 +4,8 @@
     map tools.relative [
       "profiles/os/darwin"
 
-      "profiles/os/common/i18n"
-      "profiles/os/common/themes/catppuccin"
+      "profiles/os/__base__/i18n"
+      "profiles/os/__base__/themes/catppuccin"
 
       "profiles/os/darwin/desktop/quartz"
       "profiles/os/darwin/display/loginwindow"

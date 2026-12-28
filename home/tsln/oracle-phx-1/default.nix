@@ -4,14 +4,14 @@
     map tools.relative [
       "profiles/home/nixos"
 
-      "profiles/home/common/cli/replacements/nh"
+      "profiles/home/shared/cli/replacements/nh"
 
-      "profiles/home/common/cli/shells/atuin"
-      "profiles/home/common/cli/shells/starship"
-      "profiles/home/common/cli/shells/tmux"
-      "profiles/home/common/cli/shells/zsh"
+      "profiles/home/shared/cli/shells/atuin"
+      "profiles/home/shared/cli/shells/starship"
+      "profiles/home/shared/cli/shells/tmux"
+      "profiles/home/shared/cli/shells/zsh"
 
-      "profiles/home/common/dev/programs/git"
+      "profiles/home/shared/dev/programs/git"
     ]
     ++ tools.scan ./.;
 
