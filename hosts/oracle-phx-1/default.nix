@@ -17,7 +17,7 @@
       "profiles/os/nixos/services/xray"
       "profiles/os/nixos/virtualisation/podman"
 
-      "profiles/user/tsln/nixos/home"
+      "profiles/user/nixos/tsln/home"
     ]
     ++ tools.scan ./.;
 

@@ -21,8 +21,12 @@ in
   ++ tools.parent ./.
   ++ tools.files ./.;
 
-  home = {
-    username = lib.mkDefault "tsln";
-    homeDirectory = lib.mkDefault directory;
-  };
+  # Derive the platform-specific home directory from the effective username.
+  home.username = lib.mkDefault "tsln";
+  home.homeDirectory = lib.mkDefault directory;
+
+  # Schedule daily garbage collection with a randomized delay.
+  nix.gc.dates = lib.mkDefault "daily";
+  nix.gc.persistent = lib.mkDefault true;
+  nix.gc.randomizedDelaySec = lib.mkDefault "15min";
 }

@@ -7,7 +7,10 @@
 }:
 {
   imports = [
-    inputs.home-manager.darwinModules.home-manager
+    inputs.home-manager.nixosModules.home-manager
+  ]
+  ++ map tools.relative [
+    "profiles/user/__base__/home"
   ]
   ++ tools.parent ./.
   ++ tools.files ./.;

@@ -2,15 +2,31 @@
   config,
   tools,
   lib,
+  pkgs,
   ...
 }:
 let
   inherit (config.home) username homeDirectory;
 
-  publicKeys = import (tools.relative "secrets/agenix-keys.nix");
-  authorizedKeys = import (tools.relative "secrets/authorized-keys.nix");
+  publicKeys = (import (tools.relative "secrets/agenix-keys.nix")).users.${username} or [ ];
+  authorizedKeys = (import (tools.relative "secrets/authorized-keys.nix")).users.${username} or null;
 in
 {
+  home.packages = [
+    pkgs.agenix-cli
+  ];
+
+  # Fall back to temporary bootstrap keys if local SSH identities are unavailable.
+  age.identityPaths = [
+    "${homeDirectory}/.ssh/id_rsa"
+    "${homeDirectory}/.ssh/id_ed25519"
+    "/tmp/id_rsa"
+    "/tmp/id_ed25519"
+  ];
+
+  age.secretsDir = "${homeDirectory}/.agenix";
+  age.secretsMountPoint = "${homeDirectory}/.agenix.d";
+
   age.secrets =
     let
       secret = tools.relative "secrets/users/${username}/id_ed25519.age";
@@ -24,15 +40,11 @@ in
       };
     };
 
-  home.file =
-    let
-      keys = publicKeys.users.${username} or [ ];
-    in
-    lib.optionalAttrs (keys != [ ]) {
-      ".ssh/id_ed25519.pub".text = lib.head keys;
-    };
+  home.file = lib.optionalAttrs (publicKeys != [ ]) {
+    ".ssh/id_ed25519.pub".text = lib.head publicKeys;
+  };
 
-  home.activation = lib.optionalAttrs (authorizedKeys ? users.${username}) {
+  home.activation = lib.optionalAttrs (authorizedKeys != null) {
     authorizedKeys = lib.hm.dag.entryAfter [ "writeBoundary" ] (
       lib.concatStringsSep "\n" (
         [
@@ -40,9 +52,7 @@ in
           "run rm -f $HOME/.ssh/authorized_keys"
           "run umask 077"
         ]
-        ++ map (
-          key: "run echo ${lib.escapeShellArg key} >> $HOME/.ssh/authorized_keys"
-        ) authorizedKeys.users.${username}
+        ++ map (key: "run echo ${lib.escapeShellArg key} >> $HOME/.ssh/authorized_keys") authorizedKeys
       )
     );
   };

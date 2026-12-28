@@ -12,6 +12,20 @@ let
   authorizedKeys = (import (relative "secrets/authorized-keys.nix")).hosts.${hostName} or null;
 in
 {
+  # Let agenix use system, persisted, or temporary bootstrap keys for decryption.
+  age.identityPaths = [
+    "/etc/ssh/keys/ssh_host_ed25519_key"
+    "/etc/ssh/keys/ssh_host_rsa_key"
+  ]
+  ++ [
+    "/persist/etc/ssh/keys/ssh_host_ed25519_key"
+    "/persist/etc/ssh/keys/ssh_host_rsa_key"
+  ]
+  ++ [
+    "/tmp/id_ed25519"
+    "/tmp/id_rsa"
+  ];
+
   age.secrets =
     # Private Keys
     let

@@ -19,7 +19,7 @@
       "profiles/os/nixos/themes/catppuccin"
       "profiles/os/nixos/virtualisation/docker"
 
-      "profiles/user/tsln/nixos/home"
+      "profiles/user/nixos/tsln/home"
     ]
     ++ tools.scan ./.;
 

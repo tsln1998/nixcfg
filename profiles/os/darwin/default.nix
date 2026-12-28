@@ -1,6 +1,7 @@
 {
   inputs,
   outputs,
+  lib,
   tools,
   ...
 }:
@@ -14,5 +15,9 @@
   ++ tools.parent ./.
   ++ tools.files ./.;
 
-  documentation.enable = false;
+  # Skip local documentation by default to keep the system closure smaller.
+  documentation.enable = lib.mkDefault false;
+
+  # Allow macOS administrators to use trusted Nix daemon settings.
+  nix.settings.trusted-users = [ "@admin" ];
 }

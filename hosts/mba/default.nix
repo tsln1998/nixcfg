@@ -11,7 +11,7 @@
       "profiles/os/darwin/security/sudo"
       "profiles/os/darwin/themes/catppuccin"
 
-      "profiles/user/tsln/darwin"
+      "profiles/user/darwin/tsln"
     ]
     ++ tools.scan ./.;
 
