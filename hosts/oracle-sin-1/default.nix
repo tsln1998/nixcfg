@@ -5,6 +5,7 @@
       "profiles/os/nixos/i18n/timezone/HongKong"
 
       "profiles/os/nixos/kernel/bbr"
+      "profiles/os/nixos/networking/firewall"
       "profiles/os/nixos/security/sudo"
 
       "profiles/os/nixos/services/gitops"

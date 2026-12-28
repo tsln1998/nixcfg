@@ -7,14 +7,4 @@ _: {
     "net.ipv4.tcp_rmem" = "4096 131072 8388608";
     "net.ipv4.tcp_wmem" = "4096 65536 8388608";
   };
-
-  networking = {
-    usePredictableInterfaceNames = false;
-    firewall = {
-      enable = true;
-    };
-    nftables = {
-      enable = true;
-    };
-  };
 }

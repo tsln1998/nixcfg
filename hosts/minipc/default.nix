@@ -11,10 +11,14 @@
       "profiles/os/nixos/kernel/kmscon"
       "profiles/os/nixos/kernel/plymouth"
 
+      "profiles/os/nixos/networking/firewall"
+      "profiles/os/nixos/networking/networkmanager"
+
       "profiles/os/nixos/security/sudo"
       "profiles/os/nixos/services/kpmcore"
       "profiles/os/nixos/services/openssh"
       "profiles/os/nixos/themes/catppuccin"
+      "profiles/os/nixos/virtualisation/docker"
 
       "profiles/user/tsln/nixos/home"
     ]
