@@ -13,6 +13,8 @@ let
   workdir = "/var/lib/substore";
 in
 {
+  imports = tools.parent ./. ++ tools.files ./.;
+
   # Secrets
   age.secrets."hosts/${hostName}/${name}/config.env" = {
     file = relative "secrets/hosts/${hostName}/${name}/config.env.age";

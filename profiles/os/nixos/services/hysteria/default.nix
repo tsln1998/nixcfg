@@ -5,6 +5,8 @@ let
   inherit (config.networking) hostName;
 in
 {
+  imports = tools.parent ./. ++ tools.files ./.;
+
   age.secrets."hosts/${hostName}/hysteria/config.yaml" = {
     file = relative "secrets/hosts/${hostName}/hysteria/config.yaml.age";
     mode = "0644";

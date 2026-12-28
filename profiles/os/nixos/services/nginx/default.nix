@@ -5,6 +5,8 @@ let
   inherit (config.networking) hostName;
 in
 {
+  imports = tools.parent ./. ++ tools.files ./.;
+
   age.secrets."hosts/${hostName}/nginx/config.conf" = {
     file = relative "secrets/hosts/${hostName}/nginx/config.conf.age";
     mode = "0644";
