@@ -1,15 +1,10 @@
 {
-  inputs,
   config,
   tools,
   ...
 }:
 {
-  imports = [
-    inputs.home-manager.nixosModules.home-manager
-  ]
-  ++ tools.parent ./.
-  ++ tools.files ./.;
+  imports = tools.parent ./. ++ tools.files ./.;
 
   users.users.tsln = {
     isNormalUser = true;

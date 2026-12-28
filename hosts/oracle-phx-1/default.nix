@@ -13,8 +13,7 @@
       "profiles/os/nixos/services/openssh"
       "profiles/os/nixos/virtualisation/podman"
 
-      "profiles/user/tsln/nixos"
-      "profiles/user/tsln/common/home"
+      "profiles/user/tsln/nixos/home"
     ]
     ++ tools.scan ./.;
 
