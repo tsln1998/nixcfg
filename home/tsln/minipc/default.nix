@@ -2,19 +2,14 @@
 {
   imports =
     map tools.relative [
-      "profiles/home/nixos"
-
       "profiles/home/shared/cli/editors/neovim"
-
       "profiles/home/shared/cli/monitors/btop"
       "profiles/home/shared/cli/monitors/fastfetch"
       "profiles/home/shared/cli/monitors/htop"
-
       "profiles/home/shared/cli/replacements/bat"
       "profiles/home/shared/cli/replacements/eza"
       "profiles/home/shared/cli/replacements/nh"
       "profiles/home/shared/cli/replacements/zoxide"
-
       "profiles/home/shared/cli/shells/atuin"
       "profiles/home/shared/cli/shells/starship"
       "profiles/home/shared/cli/shells/tmux"
@@ -23,18 +18,14 @@
       "profiles/home/shared/dev/agents/herdr"
       "profiles/home/shared/dev/agents/openai"
       "profiles/home/shared/dev/agents/skills/workflow-commit"
-
       "profiles/home/shared/dev/editors/zed/profiles/nixd"
       "profiles/home/shared/dev/editors/zed/profiles/proto"
-
       "profiles/home/shared/dev/languages/gcc"
       "profiles/home/shared/dev/languages/go"
       "profiles/home/shared/dev/languages/nodejs"
       "profiles/home/shared/dev/languages/python"
       "profiles/home/shared/dev/languages/rust"
-
       "profiles/home/shared/dev/libraries/openssl"
-
       "profiles/home/shared/dev/programs/beads"
       "profiles/home/shared/dev/programs/cloc"
       "profiles/home/shared/dev/programs/codegraph"
@@ -71,7 +62,6 @@
       "profiles/home/nixos/apps/skanlite"
       "profiles/home/nixos/apps/vlc"
       "profiles/home/nixos/apps/zed"
-
       "profiles/home/nixos/desktop/plasma/alaways-on"
       "profiles/home/nixos/i18n/zh-CN"
       "profiles/home/nixos/themes/catppuccin"
