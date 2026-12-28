@@ -10,14 +10,5 @@ _: {
     networkmanager = {
       enable = true;
     };
-    timeServers = [
-      "pool.ntp.org"
-
-      "ntp.aliyun.com"
-      "ntp.tencent.com"
-
-      "time.apple.com"
-      "time.windows.com"
-    ];
   };
 }

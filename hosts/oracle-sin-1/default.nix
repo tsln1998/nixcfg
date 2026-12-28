@@ -2,9 +2,7 @@
 {
   imports =
     map tools.relative [
-      "profiles/os/nixos"
-
-      "profiles/os/__base__/i18n/timezone"
+      "profiles/os/nixos/i18n/timezone/HongKong"
 
       "profiles/os/nixos/kernel/bbr"
       "profiles/os/nixos/security/sudo"
